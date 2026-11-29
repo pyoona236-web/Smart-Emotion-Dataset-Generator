@@ -411,4 +411,4 @@ This software system enables users to import one or multiple video files, config
 
 if __name__ == "__main__":
     ensure_output_structure()
-    demo.launch(inbrowser=True)
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)), inbrowser=False)
