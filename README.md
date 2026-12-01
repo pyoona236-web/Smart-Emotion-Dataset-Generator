@@ -44,6 +44,21 @@ python main.py
 Smart Dataset Generator for Emotion Recognition in Videos
 
 
-## 🎥 Project Demo
+## 📸 Application Screenshots
 
-https://github.com/pyoona236-web/Smart-Emotion-Dataset-Generator/blob/main/video%20demo.mp4
+The following screenshots demonstrate the application's interface, emotion detection process, and generated dataset output.
+
+### Main Application Interface
+![Main Application Interface](screenshots/main-interface.png)
+
+### Emotion Detection
+![Emotion Detection](screenshots/emotion-detection.png)
+
+### Generated Dataset
+![Generated Dataset](screenshots/generated-dataset.png)
+
+## 🎥 Video Demonstration
+
+A short video demonstrating the Smart Emotion Dataset Generator in action:
+
+[▶ Download and Watch the Demo Video](./video%20demo.mp4)
