@@ -46,4 +46,4 @@ Smart Dataset Generator for Emotion Recognition in Videos
 
 ## 🎥 Project Demo
 
-https://github.com/pyoona236-web/Smart-Emotion-Dataset-Generator/raw/refs/heads/main/video%20demo.mp4
+https://github.com/pyoona236-web/Smart-Emotion-Dataset-Generator/blob/main/video%20demo.mp4
