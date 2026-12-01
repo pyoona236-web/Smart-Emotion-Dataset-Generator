@@ -42,3 +42,9 @@ python main.py
 ## Project Title
 
 Smart Dataset Generator for Emotion Recognition in Videos
+
+## 🎥 Project Demo
+
+Watch the Smart Emotion Dataset Generator in action:
+
+[▶ Watch Video Demo](./video%20demo.mp4)
